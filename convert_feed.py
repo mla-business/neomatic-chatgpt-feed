@@ -86,11 +86,7 @@ def convert(item, country):
         if float(sale.split()[0]) < float(row["price"].split()[0]):
             row["sale_price"] = sale
 
-    for shipping in item.findall(G + "shipping"):
-        cost = text(shipping, G + "price")
-        if text(shipping, G + "country") == country and MONEY.match(cost):
-            row["shipping_price"] = cost
-            break
+    # Pas de shipping_price : livraison offerte dès 2 pneus, un prix par produit induirait en erreur.
     return row, None
 
 
