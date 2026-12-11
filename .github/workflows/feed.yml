@@ -2,8 +2,9 @@ name: Flux ChatGPT
 
 on:
   schedule:
-    - cron: "17 7 * * *"   # 07:17 UTC, après la génération du XML (06:00 UTC)
-    - cron: "17 11 * * *"  # second essai dans la journée
+    - cron: "23 6 * * *"   # 06:23 UTC, juste après le XML (vers 06:04 UTC)
+    - cron: "17 7 * * *"   # essai de secours
+    - cron: "17 11 * * *"  # dernier essai de la journée
   workflow_dispatch:
     inputs:
       accept_drop:
